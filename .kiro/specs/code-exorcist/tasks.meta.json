@@ -1,0 +1,107 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Initialize project scaffold and Halloween design system": [
+      {
+        "executionId": "13439ecd-0fd3-49f1-b0bf-7aedab5192c4",
+        "chatSessionId": "sess_91f066fd-c693-4b7a-a05f-e018e5e50a01",
+        "timestamp": 1796095953571
+      },
+      {
+        "executionId": "13439ecd-0fd3-49f1-b0bf-7aedab5192c4",
+        "chatSessionId": "sess_91f066fd-c693-4b7a-a05f-e018e5e50a01",
+        "timestamp": 1796095967455
+      },
+      {
+        "executionId": "13439ecd-0fd3-49f1-b0bf-7aedab5192c4",
+        "chatSessionId": "sess_91f066fd-c693-4b7a-a05f-e018e5e50a01",
+        "timestamp": 1796096137690
+      }
+    ],
+    "2. Implement core data types and state management": [
+      {
+        "executionId": "13439ecd-0fd3-49f1-b0bf-7aedab5192c4",
+        "chatSessionId": "sess_91f066fd-c693-4b7a-a05f-e018e5e50a01",
+        "timestamp": 1796095953767
+      },
+      {
+        "executionId": "13439ecd-0fd3-49f1-b0bf-7aedab5192c4",
+        "chatSessionId": "sess_91f066fd-c693-4b7a-a05f-e018e5e50a01",
+        "timestamp": 1796096141387
+      },
+      {
+        "executionId": "13439ecd-0fd3-49f1-b0bf-7aedab5192c4",
+        "chatSessionId": "sess_91f066fd-c693-4b7a-a05f-e018e5e50a01",
+        "timestamp": 1796096229791
+      }
+    ],
+    "3. Build the Grimoire Code Editor and sample presets": [
+      {
+        "executionId": "13439ecd-0fd3-49f1-b0bf-7aedab5192c4",
+        "chatSessionId": "sess_91f066fd-c693-4b7a-a05f-e018e5e50a01",
+        "timestamp": 1796095953936
+      },
+      {
+        "executionId": "13439ecd-0fd3-49f1-b0bf-7aedab5192c4",
+        "chatSessionId": "sess_91f066fd-c693-4b7a-a05f-e018e5e50a01",
+        "timestamp": 1796096233785
+      },
+      {
+        "executionId": "13439ecd-0fd3-49f1-b0bf-7aedab5192c4",
+        "chatSessionId": "sess_91f066fd-c693-4b7a-a05f-e018e5e50a01",
+        "timestamp": 1796096401730
+      }
+    ],
+    "4. Build the hybrid bug-to-spirit analysis engine": [
+      {
+        "executionId": "13439ecd-0fd3-49f1-b0bf-7aedab5192c4",
+        "chatSessionId": "sess_91f066fd-c693-4b7a-a05f-e018e5e50a01",
+        "timestamp": 1796095954044
+      },
+      {
+        "executionId": "13439ecd-0fd3-49f1-b0bf-7aedab5192c4",
+        "chatSessionId": "sess_91f066fd-c693-4b7a-a05f-e018e5e50a01",
+        "timestamp": 1796096404987
+      },
+      {
+        "executionId": "13439ecd-0fd3-49f1-b0bf-7aedab5192c4",
+        "chatSessionId": "sess_91f066fd-c693-4b7a-a05f-e018e5e50a01",
+        "timestamp": 1796096703715
+      }
+    ],
+    "5. Implement the interactive Exorcism Ritual and diff patching": [
+      {
+        "executionId": "13439ecd-0fd3-49f1-b0bf-7aedab5192c4",
+        "chatSessionId": "sess_91f066fd-c693-4b7a-a05f-e018e5e50a01",
+        "timestamp": 1796095954129
+      },
+      {
+        "executionId": "13439ecd-0fd3-49f1-b0bf-7aedab5192c4",
+        "chatSessionId": "sess_91f066fd-c693-4b7a-a05f-e018e5e50a01",
+        "timestamp": 1796096708242
+      },
+      {
+        "executionId": "13439ecd-0fd3-49f1-b0bf-7aedab5192c4",
+        "chatSessionId": "sess_91f066fd-c693-4b7a-a05f-e018e5e50a01",
+        "timestamp": 1796096912120
+      }
+    ],
+    "6. Final verification, Kiro hooks check, and demo preparation": [
+      {
+        "executionId": "13439ecd-0fd3-49f1-b0bf-7aedab5192c4",
+        "chatSessionId": "sess_91f066fd-c693-4b7a-a05f-e018e5e50a01",
+        "timestamp": 1796095954219
+      },
+      {
+        "executionId": "13439ecd-0fd3-49f1-b0bf-7aedab5192c4",
+        "chatSessionId": "sess_91f066fd-c693-4b7a-a05f-e018e5e50a01",
+        "timestamp": 1796096915728
+      },
+      {
+        "executionId": "13439ecd-0fd3-49f1-b0bf-7aedab5192c4",
+        "chatSessionId": "sess_91f066fd-c693-4b7a-a05f-e018e5e50a01",
+        "timestamp": 1796097104871
+      }
+    ]
+  }
+}

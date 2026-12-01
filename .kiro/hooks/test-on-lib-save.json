@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Run Vitest on src/lib changes",
+      "trigger": "PostFileSave",
+      "description": "Runs Vitest whenever a file in src/lib/ is saved.",
+      "matcher": "src[/\\\\]lib[/\\\\].*",
+      "action": {
+        "type": "command",
+        "command": "npm test",
+        "timeout": 120
+      }
+    }
+  ]
+}

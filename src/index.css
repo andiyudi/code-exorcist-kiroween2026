@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+  body {
+    @apply bg-crypt font-sans text-bone antialiased;
+  }
+  :focus-visible {
+    @apply outline outline-2 outline-offset-2 outline-emerald;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply rounded-md bg-emerald px-4 py-2 font-semibold text-ink transition-colors hover:bg-amber;
+  }
+  .btn-ghost {
+    @apply rounded-md border border-emerald bg-tomb px-4 py-2 text-bone transition-colors hover:bg-slab;
+  }
+  .panel {
+    @apply rounded-lg border border-slab bg-tomb p-4;
+  }
+}
+
+/* Calm Mode: disables shake/particle/float animations (Requirement 4.2).
+   Applied via the data attribute set by ReducedMotionProvider. */
+html[data-calm='true'] *,
+html[data-calm='true'] *::before,
+html[data-calm='true'] *::after {
+  animation: none !important;
+  transition: none !important;
+  scroll-behavior: auto !important;
+}
+html[data-calm='true'] .particle {
+  display: none !important;
+}
