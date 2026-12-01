@@ -1,7 +1,20 @@
-# Requirements Document: CodeExorcist
+# Requirements Document
 
 ## Introduction
 CodeExorcist is a beginner-friendly, Halloween-themed web application designed to help novice developers understand, debug, and refactor problematic code. Instead of intimidating compiler errors or dry static analysis logs, CodeExorcist translates bugs, anti-patterns, and security flaws into themed "spirits" (e.g., *Infinite Loop Poltergeist*, *Memory Leak Ghoul*, *Syntax Specter*) and guides users step-by-step through "exorcising" (fixing) them with clear, educational explanations.
+
+## Glossary
+
+- **System:** The CodeExorcist web application, including the browser client and the `/api/analyze` endpoint.
+- **Spirit:** One detected code issue, shown with a themed name, severity, line range, explanation, hint and patch.
+- **Spirit Archetype:** The category of a spirit, such as Syntax Specter (syntax error) or Infinite Loop Poltergeist (unbounded loop).
+- **Severity:** How serious a spirit is: Low, Medium or Critical.
+- **Haunting List:** The panel that lists detected spirits (the Spirit Bestiary panel in the design).
+- **Exorcism Ritual:** The step-by-step guide for one spirit: why the bug happens, a hint, and a patched code preview.
+- **Exorcism:** Applying the patch of one spirit to the code in the editor.
+- **Sanctuary Purity Meter:** A score from 0% to 100% showing how much of the detected problem weight has been fixed.
+- **Sample Haunted Snippet:** One of the built-in buggy code presets that can be loaded with one click.
+- **Calm Mode:** The Reduced Motion setting that turns off shake and particle animations.
 
 ## Requirements
 
